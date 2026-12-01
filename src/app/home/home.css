@@ -12,6 +12,17 @@ button.primary {
     margin-top: 12px;
 }
 
+header {
+    display: block;
+    height: 60px;
+    padding: var(--content-padding);
+    box-shadow: 0px 5px 25px var(--shadow-color);
+}
+
+.content {
+    padding: var(--content-padding);
+}
+
 .results {
     display: grid;
     column-gap: 14px;
