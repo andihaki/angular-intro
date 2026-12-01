@@ -9,7 +9,7 @@ export const routes: Routes = [
         path: 'docs',
         loadComponent: () => import('./docs/docs-layout.component').then(mod => mod.DocsLayoutComponent),
         children: [
-            { path: '', redirectTo: 'basic', pathMatch: 'full' },
+            { path: '', redirectTo: 'component', pathMatch: 'full' },
             {
                 path: 'input',
                 loadComponent: () => import('./docs/bank.component').then(mod => mod.MyInputComponent)
@@ -23,9 +23,14 @@ export const routes: Routes = [
                 loadComponent: () => import('./docs/provider.component').then(mod => mod.HelloProviderComponent)
             },
             {
-                path: 'basic',
+                path: 'component',
                 loadComponent: () => import('./docs/profile/user-profile.component').then(mod => mod.UserProfileComponent)
             },
+            {
+                path: '**',
+                redirectTo: '',
+                pathMatch: 'full'
+            }
         ]
     },
     {

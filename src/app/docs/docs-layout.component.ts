@@ -9,7 +9,8 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
       <a routerLink="/docs/input" routerLinkActive="active">Input</a>
       <a routerLink="/docs/output" routerLinkActive="active">Output</a>
       <a routerLink="/docs/provider" routerLinkActive="active">Provider</a>
-      <a routerLink="/docs/basic" routerLinkActive="active">Basic</a>
+      <a routerLink="/docs/component" routerLinkActive="active">Component</a>
+      <a routerLink="/docs/signal" routerLinkActive="active">Signal</a>
     </nav>
     <router-outlet />
   `,
