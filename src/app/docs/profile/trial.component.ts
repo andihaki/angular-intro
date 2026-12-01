@@ -2,7 +2,6 @@ import { Component, computed, signal } from "@angular/core";
 
 @Component({
     selector: 'trial',
-    standalone: true,
     template: `
         <button (click)="toggleTrial()">{{ isTrial() ? 'Deactivate Trial' : 'Activate Trial' }} </button>
     `
